@@ -1,15 +1,21 @@
 {
-  "workbench.colorTheme": "Default Dark+",
-  "cmake.configureOnOpen": false,
-  "editor.formatOnSaveMode": "modifications",
-  "editor.rulers": [90],
-  "editor.renderWhitespace": "boundary",
-  "workbench.quickOpen.closeOnFocusLost": false,
-  "editor.tabSize": 2,
-  "python.analysis.autoImportCompletions": false,
-  "markdown.validate.enabled": true,
-  "redhat.telemetry.enabled": false,
-  "[python]": {
-      "editor.formatOnType": true
-  }
+    // Coding
+    "workbench.colorTheme": "Dark Modern", // Use Default Dark+ as backup
+    "cmake.configureOnOpen": false,
+    "editor.formatOnSaveMode": "modifications",
+    "editor.rulers": [90],
+    "editor.renderWhitespace": "boundary",
+    "workbench.quickOpen.closeOnFocusLost": false,
+    "editor.tabSize": 2,
+    "python.analysis.autoImportCompletions": false,
+    "markdown.validate.enabled": true,
+    "[python]": {
+        "editor.formatOnType": true
+    },
+
+    // Telemetry (disable)
+    "workbench.startupEditor": "none",
+    "telemetry.feedback.enabled": false,
+    "telemetry.telemetryLevel": "off",
+    "telemetry.editStats.enabled": false
 }
