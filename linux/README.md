@@ -25,8 +25,10 @@
 
 ### Add git branch to the end of the prompt
 
-Add (make sure part fo the code is not already present) the following piece of
-code to ~/.bashrc:
+1. Check if PS1 is already being populated in the file
+2. If:
+    - Not: copy the snippet below in `.bash_rc`
+    - Yes: replace the PS1 handling with the snippet below (CAUTION: be careful and backup before replacing!)
 
 ```bash
 # Get git branch name
