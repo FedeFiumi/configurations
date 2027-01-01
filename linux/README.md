@@ -69,6 +69,18 @@ bind 'set bell-style none'
 
 #### Sudo insults
 
+⚠️ Note: this does not work on systems that does not implements `insults`
+(e.g Ubuntu 26.04, which is based on sudo-rs). Verify first it first!
+
+To verify:
+
+1. run: `apt source sudo`
+2. cd the output and look inside `/plugins/sudoers/`
+3. If insults are installed, it should be possible to see them inside header files named with
+`ins` prefix, or named `insults.h`.
+
+To install:
+
 1. Run: `sudo visudo`
 
 2. In the opened document add this: `Defaults   insults`
